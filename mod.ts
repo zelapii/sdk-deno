@@ -22,8 +22,14 @@ export {
 export { ZelAIError } from "./src/lib/errors.ts";
 export { parseSSE } from "./src/lib/stream.ts";
 export { withRetry, createRetry } from "./src/lib/retry.ts";
+export { Guardrails } from "./src/sdk/guardrails.ts";
+export { BanManager, MemoryBanStore, assertNotBanned } from "./src/sdk/ban.ts";
+export { createZelAIWorker } from "./src/sdk/worker.ts";
 export type { RetryOptions, RetryResult } from "./src/lib/retry.ts";
 export type * from "./src/models/types.ts";
+export type * from "./src/sdk/guardrails.ts";
+export type * from "./src/sdk/ban.ts";
+export type * from "./src/sdk/worker.ts";
 
 import { ZelAI } from "./src/sdk/client.ts";
 /** Default ZelAI client export. */

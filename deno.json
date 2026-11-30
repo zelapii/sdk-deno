@@ -4,7 +4,10 @@
   "exports": {
     ".": "./mod.ts",
     "./account": "./src/account.ts",
-    "./retry": "./src/retry.ts"
+    "./retry": "./src/retry.ts",
+    "./guardrails": "./src/guardrails.ts",
+    "./ban": "./src/ban.ts",
+    "./worker": "./src/worker.ts"
   },
   "tasks": {
     "check": "deno check mod.ts",
@@ -13,7 +16,10 @@
   },
   "compilerOptions": {
     "strict": true,
-    "lib": ["deno.window", "dom"]
+    "lib": [
+      "deno.window",
+      "dom"
+    ]
   },
   "license": "Apache-2.0",
   "description": "Official Deno/TypeScript SDK for the ZelAI OpenAI-compatible API.",
