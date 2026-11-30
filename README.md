@@ -1,20 +1,20 @@
 # ZelAI Deno SDK
 
-[![JSR](https://jsr.io/badges/@zelapi/sdk-deno)](https://jsr.io/@zelapi/sdk-deno)
-[![JSR Score](https://jsr.io/badges/@zelapi/sdk-deno/score)](https://jsr.io/@zelapi/sdk-deno)
+[![JSR](https://jsr.io/badges/@zelapi/sdk)](https://jsr.io/@zelapi/sdk)
+[![JSR Score](https://jsr.io/badges/@zelapi/sdk/score)](https://jsr.io/@zelapi/sdk)
 
 SDK Deno/TypeScript resmi untuk [ZelAI](https://zelapi.eu.cc) — API OpenAI-compatible dengan base URL tunggal.
 
 - Repo: https://github.com/zelapii/sdk-deno
-- JSR: https://jsr.io/@zelapi/sdk-deno
+- JSR: https://jsr.io/@zelapi/sdk
 - Base URL: `https://zelapi.eu.cc/v1`
 
 ## Install / Import
 
 ```ts
-import ZelAI from "jsr:@zelapi/sdk-deno";
+import ZelAI from "jsr:@zelapi/sdk";
 // atau pin version:
-// import ZelAI from "jsr:@zelapi/sdk-deno@0.1.1";
+// import ZelAI from "jsr:@zelapi/sdk@0.1.1";
 ```
 
 Untuk development lokal dari repo ini:
@@ -35,7 +35,7 @@ deno run --allow-net --allow-env main.ts
 ## Quickstart
 
 ```ts
-import ZelAI from "jsr:@zelapi/sdk-deno";
+import ZelAI from "jsr:@zelapi/sdk";
 
 const client = new ZelAI({
   apiKey: Deno.env.get("ZELAI_API_KEY"), // opsional untuk model keyless
@@ -52,7 +52,7 @@ console.log(completion.choices[0]?.message?.content);
 ## Konfigurasi Client
 
 ```ts
-import { ZelAI } from "jsr:@zelapi/sdk-deno";
+import { ZelAI } from "jsr:@zelapi/sdk";
 
 const client = new ZelAI({
   apiKey: Deno.env.get("ZELAI_API_KEY"),
@@ -169,7 +169,7 @@ await client.chat.completions.create(
 SDK melempar `ZelAIError` untuk error API, timeout/abort, parse, dan transport.
 
 ```ts
-import { ZelAIError } from "jsr:@zelapi/sdk-deno";
+import { ZelAIError } from "jsr:@zelapi/sdk";
 
 try {
   await client.chat.completions.create({
