@@ -156,7 +156,7 @@ export class BanManager {
   }
   /** Removes a ban. */ async unban(subjectType: BanSubjectType, subject: string): Promise<void> { await this.opts.store.del?.(this.k("ban", subjectType, normalize(subject))); }
   /** Gets ban record. */
-  async getBan(subjectType: BanSubjectType, subject: string, now = Date.now()): Promise<BanRecord | undefined> {
+  async getBan(subjectType: BanSubjectType, subject: string, now: number = Date.now()): Promise<BanRecord | undefined> {
     const raw = await this.opts.store.get(this.k("ban", subjectType, normalize(subject)));
     if (!raw) return undefined;
     try {
