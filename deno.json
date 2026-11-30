@@ -22,6 +22,6 @@
     ]
   },
   "license": "Apache-2.0",
-  "description": "Official Deno/TypeScript SDK for the ZelAI OpenAI-compatible API.",
+  "description": "Official Deno/TypeScript SDK for the ZelAI OpenAI-compatible API, with account, guardrails, worker gateway, ban, and retry utilities.",
   "repository": "https://github.com/zelapii/sdk-deno"
 }
