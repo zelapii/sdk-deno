@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zelapii/sdk/main/assets/zelapi-sdk-dark.png" alt="ZelAI SDK" width="100%" />
+  <img src="https://raw.githubusercontent.com/zelapii/sdk-deno/main/assets/zelapi-sdk-dark.png" alt="ZelAI SDK" width="100%" />
 </p>
 
 # ZelAI Deno SDK
