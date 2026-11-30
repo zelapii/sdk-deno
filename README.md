@@ -26,7 +26,7 @@ import ZelAI from "jsr:@zelapi/sdk";
 Pin a version:
 
 ```ts
-import ZelAI from "jsr:@zelapi/sdk@0.2.0";
+import ZelAI from "jsr:@zelapi/sdk@0.2.1";
 ```
 
 ## Requirements
