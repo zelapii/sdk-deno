@@ -7,7 +7,7 @@
  *
  * @example
  * ```ts
- * import ZelAI from "jsr:@zelapi/sdk";
+ * import ZelAI from "jsr:@zelapi/sdk-deno";
  *
  * const client = new ZelAI({ apiKey: Deno.env.get("ZELAI_API_KEY") });
  * const completion = await client.chat.completions.create({

@@ -1,5 +1,5 @@
 {
-  "name": "@zelapi/sdk",
+  "name": "@zelapi/sdk-deno",
   "version": "0.1.2",
   "exports": "./mod.ts",
   "tasks": {
