@@ -1,19 +1,21 @@
 {
   "name": "@zelapi/sdk",
-  "version": "0.1.2",
-  "exports": "./mod.ts",
+  "version": "0.2.0",
+  "exports": {
+    ".": "./mod.ts",
+    "./account": "./src/account.ts",
+    "./retry": "./src/retry.ts"
+  },
   "tasks": {
     "check": "deno check mod.ts",
-    "test": "deno test --allow-net"
+    "test": "deno test -A",
+    "doc": "deno doc --lint mod.ts"
   },
   "compilerOptions": {
     "strict": true,
-    "lib": [
-      "deno.window",
-      "dom"
-    ]
+    "lib": ["deno.window", "dom"]
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "description": "Official Deno/TypeScript SDK for the ZelAI OpenAI-compatible API.",
   "repository": "https://github.com/zelapii/sdk-deno"
 }

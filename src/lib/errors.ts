@@ -1,4 +1,4 @@
-import type { ZelAIErrorBody } from "./types.ts";
+import type { ZelAIErrorBody } from "../models/types.ts";
 
 /** Error thrown by the ZelAI SDK for API, transport, timeout, and parse failures. */
 export class ZelAIError extends Error {
@@ -21,23 +21,14 @@ export class ZelAIError extends Error {
 
   /** Creates a ZelAIError. */
   constructor(message: string, init: {
-    /** HTTP status code. */
     status?: number;
-    /** API error code. */
     code?: string;
-    /** API error type. */
     type?: string;
-    /** API key URL. */
     apiKeyUrl?: string;
-    /** Retry delay in seconds. */
     retryAfter?: number;
-    /** Additional error details. */
     details?: Record<string, unknown>;
-    /** Response headers. */
     headers?: Headers;
-    /** Raw response body. */
     body?: unknown;
-    /** Underlying cause. */
     cause?: unknown;
   } = {}) {
     super(message, init.cause ? { cause: init.cause } : undefined);

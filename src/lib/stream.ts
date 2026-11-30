@@ -1,13 +1,7 @@
 import { ZelAIError } from "./errors.ts";
-import type { ChatCompletionChunk } from "./types.ts";
+import type { ChatCompletionChunk } from "../models/types.ts";
 
-/**
- * Parses a Server-Sent Events (SSE) response into typed JSON events.
- *
- * @typeParam T - Parsed event type, defaults to ChatCompletionChunk.
- * @param response - Fetch Response with an SSE body.
- * @returns Async generator yielding parsed SSE events until `[DONE]`.
- */
+/** Parses a Server-Sent Events (SSE) response into typed JSON events. */
 export async function* parseSSE<T = ChatCompletionChunk>(response: Response): AsyncGenerator<T> {
   if (!response.body) return;
   const reader = response.body.getReader();
@@ -25,10 +19,7 @@ export async function* parseSSE<T = ChatCompletionChunk>(response: Response): As
         const block = buffer.slice(0, sep);
         buffer = buffer.slice(sep + 2);
         const event = parseSSEBlock(block);
-        if (event === null) {
-          sep = buffer.indexOf("\n\n");
-          continue;
-        }
+        if (event === null) { sep = buffer.indexOf("\n\n"); continue; }
         if (event === "[DONE]") return;
         yield parseSSEData<T>(event);
         sep = buffer.indexOf("\n\n");
@@ -48,9 +39,8 @@ export async function* parseSSE<T = ChatCompletionChunk>(response: Response): As
 
 function parseSSEBlock(block: string): string | null {
   if (!block) return null;
-  const lines = block.split("\n");
   const data: string[] = [];
-  for (const line of lines) {
+  for (const line of block.split("\n")) {
     if (!line || line.startsWith(":")) continue;
     if (line.startsWith("data:")) data.push(line.slice(5).trimStart());
   }
