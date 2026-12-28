@@ -4,11 +4,11 @@
 
 # ZelAI Deno SDK
 
-The official Deno/TypeScript SDK for [ZelAI](https://zelapi.eu.cc) — an OpenAI-compatible API with support for Deno, Cloudflare Workers, guardrails, and security gateway features.
+The official Deno/TypeScript SDK for [ZelAI](https://zelapi.web.id) — an OpenAI-compatible API with support for Deno, Cloudflare Workers, guardrails, and security gateway features.
 
 - **Repo**: https://github.com/zelapii/sdk-deno
 - **JSR**: [`@zelapi/sdk`](https://jsr.io/@zelapi/sdk)
-- **Base URL**: `https://zelapi.eu.cc/v1`
+- **Base URL**: `https://zelapi.web.id/v1`
 
 ## SDK Installation
 
@@ -76,7 +76,7 @@ import { ZelAI } from "jsr:@zelapi/sdk";
 
 const client = new ZelAI({
   apiKey: Deno.env.get("ZELAI_API_KEY"), // default: ZELAI_API_KEY env
-  baseURL: "https://zelapi.eu.cc/v1",    // default
+  baseURL: "https://zelapi.web.id/v1",    // default
   timeoutMs: 60_000,                     // default
   defaultHeaders: { "X-App": "my-app" },
   fetch: globalThis.fetch,               // custom fetch if needed
@@ -86,7 +86,7 @@ const client = new ZelAI({
 | Option | Type | Default | Description |
 |---|---|---|---|
 | `apiKey` | `string` | `ZELAI_API_KEY` env | Bearer API key |
-| `baseURL` | `string` | `https://zelapi.eu.cc/v1` | API base URL |
+| `baseURL` | `string` | `https://zelapi.web.id/v1` | API base URL |
 | `timeoutMs` | `number` | `60000` | Request timeout |
 | `defaultHeaders` | `Record<string,string>` | `{}` | Default headers |
 | `fetch` | `typeof fetch` | `globalThis.fetch` | Custom fetch |

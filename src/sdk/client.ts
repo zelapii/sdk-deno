@@ -10,7 +10,7 @@ import type {
 } from "../models/types.ts";
 
 /** Default ZelAI API base URL. */
-export const DEFAULT_BASE_URL = "https://zelapi.eu.cc/v1";
+export const DEFAULT_BASE_URL = "https://zelapi.web.id/v1";
 /** Default request timeout in milliseconds. */
 export const DEFAULT_TIMEOUT_MS = 60_000;
 
